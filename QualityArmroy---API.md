@@ -60,6 +60,7 @@ public class PartyCharger implements ChargingHandler {
 	public String getName() {
 		return "PartyCharger";
 	}
+}
 `
 After this, all that is needed is for 'new PartyCharger' to be called in the onLoad() and all guns with this charger will now play the firework shoot event when the player shoots.
 
