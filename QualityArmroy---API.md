@@ -39,8 +39,8 @@ Creates a gun.
 QualityArmroy has ChargingHandlers and ReloadingHandlers, which allow plugin creators to have more control over what the gun does. 
 
 ## Charging Handlers
-In this example, this ChargingHandler is used to play custom sounds or apply custom effects when the gun is fired. Here is an example class:
-`public class PartyCharger implements ChargingHandler {
+In this example, this ChargingHandler is used to play custom sounds or apply custom effects when the gun is fired. Here is an example class:`
+public class PartyCharger implements ChargingHandler {
 
   public PartyCharger () {
 	ChargingManager.add(this);
