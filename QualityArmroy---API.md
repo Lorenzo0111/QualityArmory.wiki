@@ -43,6 +43,7 @@ In this example, this ChargingHandler is used to play custom sounds or apply cus
 `
 
 
+
 public class PartyCharger implements ChargingHandler {
 
 	public PartyCharger() {
