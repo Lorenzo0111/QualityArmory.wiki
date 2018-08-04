@@ -39,29 +39,7 @@ Creates a gun.
 QualityArmroy has ChargingHandlers and ReloadingHandlers, which allow plugin creators to have more control over what the gun does. 
 
 ## Charging Handlers
-In this example, this ChargingHandler is used to play custom sounds or apply custom effects when the gun is fired. Here is an example class:`
-public class PartyCharger implements ChargingHandler {
-
-  public PartyCharger () {
-	ChargingManager.add(this);
-  }
-	@Override
-	public boolean isCharging(Player player) {
-		return false;
-                //represents if the code is currently active.
-	}
-	@Override
-	public boolean shoot(Gun g, final Player player, ItemStack stack) {
-		player.playEffect(player.getEyeLocation(), Effect.FIREWORK_SHOOT, 0);
-		return false;
-                //This return false represents if the code should use the default shooting system. If set to true, QA will not use the default shooting system.
-	}
-	@Override
-	public String getName() {
-		return "PartyCharger";
-	}
-}
-`
+In this example, this ChargingHandler is used to play custom sounds or apply custom effects when the gun is fired. Here is an example class:
 After this, all that is needed is for 'new PartyCharger' to be called in the onLoad() and all guns with this charger will now play the firework shoot event when the player shoots.
 
 ## ReloadingHandler
