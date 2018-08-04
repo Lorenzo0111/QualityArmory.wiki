@@ -57,7 +57,6 @@ public class PartyCharger implements ChargingHandler {
 		return false;
                 //This return false represents if the code should use the default shooting system. If set to true, QA will not use the default shooting system.
 	}
-
 	@Override
 	public String getName() {
 
