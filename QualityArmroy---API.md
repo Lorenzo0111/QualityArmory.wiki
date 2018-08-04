@@ -20,20 +20,20 @@ Returns all Ammo types currently registered.
 Returns all Guntypes currently registered.
 ## createSimpleGun
 Creates a gun.
-*'name' represents the internal name for the gun.
-*'mat' represents the material used for the gun
-*'data' represents the data value used for the item. If the material cannot support multiple data values, set this to 0 and call "setVariant" on the gun instance to differentiate the gun from the base-minecraft item.
-*'type' represents the WeaponType for the gun. This is useful for categorizing all of the items.
-*'hasIronSights' represents whether the item should be moved to the offhand when the player aims. Useful if the item has a model that aims down the sights.
-*'ammoType' represents the ammo type used. This can either be a String or an ammo instance.
-*'acc' represents the default accuracy for the weapon. Default is 0.3
-*'swayMultiplier' represents the multiplier applied to the weapon if the player is moving
-*'maxBullets' represents the maximum bullets the gun can hold on reload.
-*'damage' represents the damage applied to the target when shot.
-*'isAutomatic' determines if the gun can go into automatic mode (where shifting+left-click will keep shooting until the player unshifts)
-*'gunDurability' represents the durability for the gun. Can be any value if you are not using the weapon-degradation system
-*'cost' represents the cost of the gun in the shot
-*'sound' represents the sound that will be used when the gun is fired.
+* 'name' represents the internal name for the gun.
+* 'mat' represents the material used for the gun
+* 'data' represents the data value used for the item. If the material cannot support multiple data values, set this to 0 and call "setVariant" on the gun instance to differentiate the gun from the base-minecraft item.
+* 'type' represents the WeaponType for the gun. This is useful for categorizing all of the items.
+* 'hasIronSights' represents whether the item should be moved to the offhand when the player aims. Useful if the item has a model that aims down the sights.
+* 'ammoType' represents the ammo type used. This can either be a String or an ammo instance.
+* 'acc' represents the default accuracy for the weapon. Default is 0.3
+* 'swayMultiplier' represents the multiplier applied to the weapon if the player is moving
+* 'maxBullets' represents the maximum bullets the gun can hold on reload.
+* 'damage' represents the damage applied to the target when shot.
+* 'isAutomatic' determines if the gun can go into automatic mode (where shifting+left-click will keep shooting until the player unshifts)
+* 'gunDurability' represents the durability for the gun. Can be any value if you are not using the weapon-degradation system
+* 'cost' represents the cost of the gun in the shot
+* 'sound' represents the sound that will be used when the gun is fired.
 
 # QualityArmory ChargingHandlers and ReloadingHandlers
 QualityArmroy has ChargingHandlers and ReloadingHandlers, which allow plugin creators to have more control over what the gun does. 
