@@ -60,7 +60,6 @@ public class PartyCharger implements ChargingHandler {
 	}
 	@Override
 	public String getName() {
-
 		return "PartyCharger";
 	}
 `
