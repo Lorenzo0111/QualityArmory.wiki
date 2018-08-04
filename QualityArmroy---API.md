@@ -65,7 +65,6 @@ public PartyCharger () {
 
 		return "PartyCharger";
 	}
-}'
 
 After this, all that is needed is for 'new PartyCharger' to be called in the onLoad() and all guns with this charger will now play the firework shoot event when the player shoots.
 
@@ -117,4 +116,3 @@ In this example, this ReloadingHandler will play a sound for every time a bullet
 
 		return "ReloadIndividuallyCharger";
 	}
-}'
