@@ -1,3 +1,7 @@
+# Overview:
+-[Guide To QualityArmory - Start Here](https://github.com/ZombieStriker/QualityArmory/wiki/Guide-To-QualityArmory/)
+-[The API](https://github.com/ZombieStriker/QualityArmory/wiki/QualityArmroy---API)
+
 # Getting Started
 First of all, welcome to QualityArmory (QA). If you have had any experience with Crackshot, then you will know about their wiki and how they set up their configs. Unlike Crackshot, QA's config for guns is straight forward. Because of this, you should be able to jump into an existing gun file and change the values that you want. **I highly recommend, if you are creating a new gun, that you first copy an existing gun, instead of creating a new one from scratch.** 
 
