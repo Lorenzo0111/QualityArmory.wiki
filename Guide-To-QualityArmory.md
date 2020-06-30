@@ -1,7 +1,8 @@
 # Getting Started
 First of all, welcome to QualityArmory (QA). If you have had any experience with Crackshot, then you will know about their wiki and how they set up their configs. Unlike Crackshot, QA's config for guns is straight forward. Because of this, we will simply jump into an existing gun file to better explain all of the bits in it. **I highly recommend, if you are creating a new gun, that you first copy an existing gun, instead of creating a new one from scratch.** For this example, we will be looking at the AK47:
 
-``name: ak47
+`Test`
+name: ak47
 displayname: '&6AK47'
 material: CROSSBOW
 id: 4
