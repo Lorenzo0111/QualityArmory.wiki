@@ -1,4 +1,4 @@
-# QualityArmroy API methods
+# QualityArmory API methods
 All API methods are located in the `me.zombie_striker.qa.QualityArmory` class. With this API, you can:
 * Create new Guns, Ammo, or misc items
 * Get Gun instances to modify
