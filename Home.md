@@ -1,1 +1,1 @@
-Welcome to the QualityArmory wiki!
+The documentation has been moved! Check the new wiki [here](https://wiki.lorenzo0111.me/qualityarmory).
