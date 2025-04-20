@@ -1,3 +1,5 @@
+The documentation has been moved! Check the new wiki [here](https://wiki.lorenzo0111.me/qualityarmory).
+
 # Overview:
 -[Guide To QualityArmory - Start Here](https://github.com/ZombieStriker/QualityArmory/wiki/Guide-To-QualityArmory/)
 
